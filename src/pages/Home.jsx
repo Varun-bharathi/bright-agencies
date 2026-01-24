@@ -46,17 +46,41 @@ function Home() {
       <section className="features animate-on-scroll">
         <div className="container">
           <div className="features-grid">
-            <div className="feature-card">
+            <div className="feature-card" style={{ '--delay': '0s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="feature-icon">🏆</div>
               <h3>Premium Quality</h3>
               <p>Handcrafted furniture using the finest materials and traditional techniques</p>
             </div>
-            <div className="feature-card">
+            <div className="feature-card" style={{ '--delay': '0.3s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="feature-icon">🌱</div>
               <h3>Sustainable</h3>
               <p>Eco-friendly manufacturing process with responsibly sourced materials</p>
             </div>
-            <div className="feature-card">
+            <div className="feature-card" style={{ '--delay': '0.6s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="feature-icon">🛠️</div>
               <h3>Customizable</h3>
               <p>Tailored solutions to match your unique style and space requirements</p>

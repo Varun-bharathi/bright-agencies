@@ -104,7 +104,15 @@ function Manufacturing() {
           <h2 className="section-title">Our Production Process</h2>
           <div className="process-grid">
             {processes.map((process, index) => (
-              <div key={index} className="process-card animate-on-scroll" style={{ animationDelay: `${index * 0.15}s` }}>
+              <div key={index} className="process-card animate-on-scroll" style={{ '--delay': `${index * 0.2}s`, animationDelay: `${index * 0.15}s` }}>
+                <div className="feature-wave">
+                  <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                    <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                  </svg>
+                  <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                    <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                  </svg>
+                </div>
                 <div className="process-step">{process.step}</div>
                 <div className="process-icon">{process.icon}</div>
                 <h3>{process.title}</h3>
@@ -119,17 +127,41 @@ function Manufacturing() {
         <div className="container">
           <h2 className="section-title">Technology & Tools</h2>
           <div className="tech-grid">
-            <div className="tech-card">
+            <div className="tech-card" style={{ '--delay': '0s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <img src="https://images.pexels.com/photos/5974058/pexels-photo-5974058.jpeg?auto=compress&cs=tinysrgb&w=600" alt="CNC Machine" />
               <h3>CNC Machines</h3>
               <p>Computer-controlled cutting for precision and consistency</p>
             </div>
-            <div className="tech-card">
+            <div className="tech-card" style={{ '--delay': '0.3s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <img src="https://images.pexels.com/photos/4792288/pexels-photo-4792288.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hand Tools" />
               <h3>Traditional Tools</h3>
               <p>Time-tested hand tools for fine detailing and finishing</p>
             </div>
-            <div className="tech-card">
+            <div className="tech-card" style={{ '--delay': '0.6s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <img src="https://images.pexels.com/photos/7218530/pexels-photo-7218530.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Quality Testing" />
               <h3>Quality Testing</h3>
               <p>Advanced testing equipment ensures durability</p>
@@ -163,22 +195,54 @@ function Manufacturing() {
         <div className="container">
           <h2 className="section-title">Certifications & Standards</h2>
           <div className="certifications-grid">
-            <div className="cert-card">
+            <div className="cert-card" style={{ '--delay': '0s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="cert-icon">🏆</div>
               <h3>ISO 9001:2015</h3>
               <p>Quality Management</p>
             </div>
-            <div className="cert-card">
+            <div className="cert-card" style={{ '--delay': '0.2s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="cert-icon">🌱</div>
               <h3>FSC Certified</h3>
               <p>Sustainable Forestry</p>
             </div>
-            <div className="cert-card">
+            <div className="cert-card" style={{ '--delay': '0.4s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="cert-icon">✓</div>
               <h3>BIS Approved</h3>
               <p>Indian Standards</p>
             </div>
-            <div className="cert-card">
+            <div className="cert-card" style={{ '--delay': '0.6s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="cert-icon">🌍</div>
               <h3>Green Certified</h3>
               <p>Eco-Friendly Products</p>

@@ -188,7 +188,15 @@ function Products() {
 
           <div className="products-grid">
             {filteredProducts.map((product, index) => (
-              <div key={product.id} className="product-card animate-on-scroll" style={{ animationDelay: `${index * 0.1}s` }}>
+              <div key={product.id} className="product-card animate-on-scroll" style={{ '--delay': `${index * 0.15}s`, animationDelay: `${index * 0.1}s` }}>
+                <div className="feature-wave">
+                  <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                    <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                  </svg>
+                  <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                    <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                  </svg>
+                </div>
                 <div className="product-image">
                   <img src={product.image} alt={product.name} />
                   <div className="product-overlay">

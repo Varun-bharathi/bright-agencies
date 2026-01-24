@@ -51,22 +51,54 @@ function About() {
         <div className="container">
           <h2 className="section-title">Our Core Values</h2>
           <div className="values-grid">
-            <div className="value-card">
+            <div className="value-card" style={{ '--delay': '0s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="value-icon">💎</div>
               <h3>Quality First</h3>
               <p>We never compromise on the quality of materials or craftsmanship. Every piece is built to last generations.</p>
             </div>
-            <div className="value-card">
+            <div className="value-card" style={{ '--delay': '0.2s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="value-icon">🤝</div>
               <h3>Customer Focus</h3>
               <p>Your satisfaction is our priority. We work closely with you to bring your vision to life.</p>
             </div>
-            <div className="value-card">
+            <div className="value-card" style={{ '--delay': '0.4s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="value-icon">🌍</div>
               <h3>Sustainability</h3>
               <p>We source materials responsibly and minimize waste in our manufacturing process.</p>
             </div>
-            <div className="value-card">
+            <div className="value-card" style={{ '--delay': '0.6s' }}>
+              <div className="feature-wave">
+                <svg className="wave-svg" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,20 Q25,10 50,20 T100,20 T150,20 T200,20 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+                <svg className="wave-svg wave-svg-2" viewBox="0 0 200 40" preserveAspectRatio="none">
+                  <path d="M0,25 Q25,15 50,25 T100,25 T150,25 T200,25 L200,40 L0,40 Z" fill="currentColor" />
+                </svg>
+              </div>
               <div className="value-icon">🎨</div>
               <h3>Innovation</h3>
               <p>While honoring tradition, we embrace modern design and manufacturing innovations.</p>
